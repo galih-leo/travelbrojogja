@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ============ PROFIL / HOME ============ -->
+  <url>
+    <loc>https://travelbrojogja.my.id/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/en/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/jp/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ============ ANTAR JEMPUT / AIRPORT TRANSFER ============ -->
+  <url>
+    <loc>https://travelbrojogja.my.id/antar-jemput.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/en/airport-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/ru/airport-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/jp/airport-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/antar-jemput.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ============ TRAVEL COMPANION ============ -->
+  <url>
+    <loc>https://travelbrojogja.my.id/travel-companion.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/en/travel-companion.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/ru/travel-companion.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://travelbrojogja.my.id/jp/travel-companion.html</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travelbrojogja.my.id/en/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://travelbrojogja.my.id/ru/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://travelbrojogja.my.id/jp/travel-companion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travelbrojogja.my.id/travel-companion.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
